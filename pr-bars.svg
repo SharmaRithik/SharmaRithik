@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 96" width="600" height="96">
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; }
+    .name { fill: #1f2328; font-size: 14px; font-weight: 600; }
+    .value { fill: #59636e; }
+    .bar { fill: #2a78d6; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0f6fc; }
+      .value { fill: #9198a1; }
+      .bar { fill: #3987e5; }
+    }
+  </style>
+
+  <text class="name" x="0" y="20">LLVM</text>
+  <path class="bar" d="M120 8H516a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
+  <text class="value" x="530" y="20">9 PRs</text>
+
+  <text class="name" x="0" y="54">llama.cpp</text>
+  <path class="bar" d="M120 42H382.67a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
+  <text class="value" x="396.67" y="54">6 PRs</text>
+
+  <text class="name" x="0" y="88">ONNX Runtime</text>
+  <path class="bar" d="M120 76H249.33a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
+  <text class="value" x="263.33" y="88">3 PRs</text>
+</svg>
