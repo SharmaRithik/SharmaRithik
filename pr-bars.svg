@@ -20,5 +20,6 @@
   <text class="value" x="396.67" y="54">6 PRs</text>
 
   <text class="name" x="0" y="88">ONNX Runtime</text>
-  <text class="value" x="130" y="88">0 PRs</text>
+  <path class="bar" d="M120 76H249.33a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
+  <text class="value" x="263.33" y="88">3 PRs</text>
 </svg>
