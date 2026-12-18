@@ -16,8 +16,8 @@
   <text class="value" x="530" y="20">9 PRs</text>
 
   <text class="name" x="0" y="54">ONNX Runtime</text>
-  <path class="bar" d="M120 42H427.11a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
-  <text class="value" x="441.11" y="54">7 PRs</text>
+  <path class="bar" d="M120 42H471.56a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
+  <text class="value" x="485.56" y="54">8 PRs</text>
 
   <text class="name" x="0" y="88">llama.cpp</text>
   <path class="bar" d="M120 76H382.67a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H120Z"/>
